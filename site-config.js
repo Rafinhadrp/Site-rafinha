@@ -13,7 +13,7 @@ window.SITE_CONFIG = {
     "discord": "rafinhadr",
     "discordLink": "",
     "instagram": "rafinhadr_",
-    "github": "rafinhadr"
+    "github": ""
   },
   "planos": [
     {
