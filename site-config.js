@@ -6,13 +6,13 @@ window.SITE_CONFIG = {
     "textoStatus": "disponível para novos projetos"
   },
   "contato": {
-    "email": "rafaelastolfi99@gmail.com",
+    "email": "contato@rafinhadr.com.br",
     "formspree": "https://formspree.io/f/xyekndkp",
     "whatsapp": "",
     "mensagemWhatsapp": "Olá! Vim pelo site e quero fazer um orçamento.",
     "discord": "rafinhadr",
     "discordLink": "",
-    "instagram": "rafinhadr_",
+    "instagram": "",
     "github": ""
   },
   "planos": [
